@@ -1382,7 +1382,7 @@
         document.head.appendChild(s);
       });
     }
-    document.getElementById('googleConfigBtn').addEventListener('click', () => {
+    document.getElementById('googleConfigBtn')?.addEventListener('click', () => {
       const current = getGoogleClientId();
       const next = prompt('Cole o Google OAuth Client ID (Web) do seu projeto no Google Cloud:', current);
       if (next === null) return;
