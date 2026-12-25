@@ -2,6 +2,14 @@
   "name": "ANIMUS — The Art of Assumption",
   "short_name": "ANIMUS",
   "lang": "pt-BR",
+  "dir": "ltr",
+  "id": "/ANIMUS-The-Art-of-Assumption/",
+  "description": "Vision board, alter ego e diário em um só lugar.",
+  "categories": [
+    "lifestyle",
+    "personalization"
+  ],
+  "orientation": "portrait-primary",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
